@@ -60,7 +60,37 @@ Items not assigned to a Thursday (remaining tea mugs and berry casserole, the sa
 - Sally for iPhone: [App Store](https://apps.apple.com/gb/app/sally-by-heysalad/id6758121321)
 - Sally for Chrome: [Chrome Web Store](https://chromewebstore.google.com/detail/sally-by-heysalad%C2%AE/bocfhkkokpfjcgchdkenflanjbkmdika)
 
-A dedicated giveaway landing page and a QR destination are not live yet. The A6 venue card includes a QR placeholder for [GIVEAWAY LANDING PAGE] once that URL is ready. Please use the website and store links above until then.
+The giveaway page is live at <https://heysalad-ai.github.io/heysalad-makerversity-giveaway/>. The A6 venue card still shows a placeholder QR graphic — the print PDF was not regenerated. When the card is reprinted, point that QR code at the live page.
+
+## Member discount codes
+
+The giveaway page reads [`codes.json`](codes.json) at the repo root. It is a JSON object with a `codes` array. While that array is empty, the page shows “Member discount codes coming soon”.
+
+```json
+{
+  "codes": []
+}
+```
+
+To publish a code Peter has issued, add an object to `codes` and push to `main`. The page updates on the next GitHub Pages deploy. Do not invent a code, and do not put a placeholder in this file — an object with a `code` is shown on the public page.
+
+```json
+{
+  "codes": [
+    {
+      "label": "Makerversity members",
+      "code": "paste the issued code",
+      "detail": "Optional one-line note, such as what the code is for"
+    }
+  ]
+}
+```
+
+- `label` — short name shown above the code. If you leave it out, the page uses “Discount”.
+- `code` — the code people should use. Required. Entries with a blank `code` are skipped.
+- `detail` — optional second line.
+
+Add one object per code. Codes are public as soon as they are on the page.
 
 ## Suggested newsletter blurb
 
@@ -88,7 +118,7 @@ Base: `https://raw.githubusercontent.com/heysalad-ai/heysalad-makerversity-givea
 | [03-weekly-story-week04-1080x1920.png](assets/03-weekly-story-week04-1080x1920.png) | 1080×1920, story — week 4, 10 Dec, espresso set | [raw](https://raw.githubusercontent.com/heysalad-ai/heysalad-makerversity-giveaway/main/assets/03-weekly-story-week04-1080x1920.png) |
 | [04-grand-prize-teaser-1080x1350.png](assets/04-grand-prize-teaser-1080x1350.png) | 1080×1350, grand prize teaser, 17 Dec | [raw](https://raw.githubusercontent.com/heysalad-ai/heysalad-makerversity-giveaway/main/assets/04-grand-prize-teaser-1080x1350.png) |
 | [05-venue-card-a6-300dpi.png](assets/05-venue-card-a6-300dpi.png) | A6 at 300 dpi (1240×1748), print proof | [raw](https://raw.githubusercontent.com/heysalad-ai/heysalad-makerversity-giveaway/main/assets/05-venue-card-a6-300dpi.png) |
-| [05-venue-card-a6.pdf](assets/05-venue-card-a6.pdf) | A6 print PDF (105×148 mm, no bleed). QR is a placeholder. | [raw](https://raw.githubusercontent.com/heysalad-ai/heysalad-makerversity-giveaway/main/assets/05-venue-card-a6.pdf) |
+| [05-venue-card-a6.pdf](assets/05-venue-card-a6.pdf) | A6 print PDF (105×148 mm, no bleed). The QR graphic is still a placeholder. Its destination is <https://heysalad-ai.github.io/heysalad-makerversity-giveaway/>. | [raw](https://raw.githubusercontent.com/heysalad-ai/heysalad-makerversity-giveaway/main/assets/05-venue-card-a6.pdf) |
 | [06-newsletter-banner-600x220.png](assets/06-newsletter-banner-600x220.png) | 600×220, newsletter header / banner | [raw](https://raw.githubusercontent.com/heysalad-ai/heysalad-makerversity-giveaway/main/assets/06-newsletter-banner-600x220.png) |
 | [HeySalad-Logo-Black.svg](assets/HeySalad-Logo-Black.svg) | Official wordmark, black on transparent | [raw](https://raw.githubusercontent.com/heysalad-ai/heysalad-makerversity-giveaway/main/assets/HeySalad-Logo-Black.svg) |
 | [cerise-2pc-grill-set-crop.jpg](assets/cerise-2pc-grill-set-crop.jpg) | Product photo, Cerise cast iron 2-piece set | [raw](https://raw.githubusercontent.com/heysalad-ai/heysalad-makerversity-giveaway/main/assets/cerise-2pc-grill-set-crop.jpg) |
