@@ -60,7 +60,7 @@ Items not assigned to a Thursday (remaining tea mugs and berry casserole, the sa
 - Sally for iPhone: [App Store](https://apps.apple.com/gb/app/sally-by-heysalad/id6758121321)
 - Sally for Chrome: [Chrome Web Store](https://chromewebstore.google.com/detail/sally-by-heysalad%C2%AE/bocfhkkokpfjcgchdkenflanjbkmdika)
 
-The giveaway page is live at <https://heysalad-ai.github.io/heysalad-makerversity-giveaway/>. The A6 venue card still shows a placeholder QR graphic — the print PDF was not regenerated. When the card is reprinted, point that QR code at the live page.
+The giveaway page is <https://heysalad-ai.github.io/heysalad-makerversity-giveaway/>. It is published by the GitHub Actions workflow [Deploy static content to Pages](.github/workflows/pages.yml). An admin still needs to turn Pages on for this repo: Settings → Pages → Build and deployment → Source: GitHub Actions, then re-run that workflow. The A6 venue card still shows a placeholder QR graphic — the print PDF was not regenerated. When the card is reprinted, point that QR code at the URL above.
 
 ## Member discount codes
 
